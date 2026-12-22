@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NBA Game Predictor</title>
+<meta name="description" content="A logistic regression model that predicts NBA game outcomes and spreads, trained on 10 seasons of box-score data, updated automatically every day.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="NBA Game Predictor">
+<meta property="og:description" content="A logistic regression model that predicts NBA game outcomes and ATS picks, trained on 10 seasons of box-score data, updated automatically every day.">
+<meta property="og:url" content="https://jonacardiel.github.io/nba-game-predictor/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="NBA Game Predictor">
+<meta name="twitter:description" content="A logistic regression model that predicts NBA game outcomes and ATS picks, trained on 10 seasons of box-score data, updated automatically every day.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;600;700&family=Roboto+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- Bump ?v= on every CSS/JS change so browsers don't pair new HTML with a cached old file. -->
+<link rel="stylesheet" href="style.css?v=2026-12-22.3">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <div>
+      <div class="brand">
+        <span class="brand-mark">NBA</span>
+        <h1>Game Predictor</h1>
+      </div>
+      <p class="tagline">Logistic regression &middot; 10 seasons of box scores &middot; recalculated every day</p>
+    </div>
+    <nav class="site-nav" aria-label="Pages">
+      <a href="./" aria-current="page">Predictions</a>
+      <a href="bracket.html">Playoff Picture</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="predictions">
+    <div class="console">
+      <div class="console-row">
+        <div class="field">
+          <label for="day-select">Game day</label>
+          <select id="day-select"></select>
+        </div>
+        <button id="run-btn" class="btn-run">
+          <span class="btn-label">Run Predictions</span>
+        </button>
+      </div>
+      <div id="console-status" class="console-status muted"></div>
+    </div>
+
+    <div id="loading-screen" class="loading-screen" hidden>
+      <div class="progress-track"></div>
+      <div class="loading-text">Running predictions&hellip;</div>
+    </div>
+
+    <div class="section-heading">
+      <h2 id="day-title"></h2>
+      <span id="last-updated" class="muted mono"></span>
+    </div>
+    <div id="games-list" class="games-list"></div>
+  </section>
+
+  <section id="title-race" hidden>
+    <div class="section-heading">
+      <h2>Road to the Finals</h2>
+      <span id="title-race-meta" class="muted mono"></span>
+    </div>
+    <p class="muted">The race for the title: at every point in the season the six likeliest champions are on the board. Teams enter when they climb into the top six and drop off when they fall out — each week re-simulated using only the results known at the time.</p>
+    <div class="chart-container title-race-chart">
+      <div id="title-race-plot" class="title-race-plot"></div>
+      <div class="title-race-controls">
+        <button id="title-race-play" class="btn-ghost" type="button">Play</button>
+        <input id="title-race-scrub" type="range" min="0" max="0" step="0.01" value="0" aria-label="Point in the season">
+        <span id="title-race-week" class="title-race-week" aria-live="polite"></span>
+      </div>
+    </div>
+    <div id="title-race-legend" class="title-race-legend"></div>
+    <p class="muted title-race-note">Each point is <span id="title-race-sims">10,000</span> simulated seasons from that date on: every remaining game is played against its real opponent, so strength of schedule and back-to-backs are built in; seeds 7–10 go through the play-in; and every playoff series is a best-of-7 with real home-court advantage. Tiebreakers are simplified to a coin flip. <a href="bracket.html">See the projected bracket &rarr;</a></p>
+  </section>
+
+  <section id="scorecard">
+    <h2>This Season's Picks</h2>
+    <div id="scorecard-cards" class="scorecard-cards"></div>
+    <p id="scorecard-caveat" class="muted small-sample-note" hidden></p>
+  </section>
+
+  <section id="performance">
+    <h2>Backtest: Walk-Forward Accuracy by Season</h2>
+    <p class="muted">Each season is predicted using a model trained only on the seasons before it — no peeking.</p>
+    <div id="chart-container" class="chart-container"></div>
+    <div class="legend">
+      <span><i class="swatch win"></i> Straight-up win accuracy</span>
+      <span><i class="swatch ats"></i> Against-the-spread accuracy</span>
+    </div>
+  </section>
+
+  <section id="how-it-works">
+    <h2>How It Works</h2>
+    <div class="how-grid">
+      <div class="how-card">
+        <h3>Features</h3>
+        <ul>
+          <li><strong>Offensive rating</strong> — points scored per 100 possessions, season to date</li>
+          <li><strong>Defensive rating</strong> — points allowed per 100 possessions</li>
+          <li><strong>Pace</strong> — possessions per 48 minutes, adjusted for overtime</li>
+          <li><strong>Rest</strong> — days since each team's last game, up to 7</li>
+          <li><strong>Back-to-backs</strong> — whether either team also played the night before</li>
+        </ul>
+        <p class="muted">Every feature is computed using only games finished before the one being predicted. Early in the season, stats blend toward last year's until enough current games exist.</p>
+      </div>
+      <div class="how-card">
+        <h3>Models</h3>
+        <ul>
+          <li><strong>Logistic regression</strong> — win probability</li>
+          <li><strong>Logistic regression</strong> — against-the-spread cover probability (spread included as a feature)</li>
+          <li><strong>Linear regression</strong> — predicted point margin, used to size the live ATS pick against the market spread</li>
+        </ul>
+        <p class="muted">Trained on 11,979 regular-season games across the 2016–17 to 2025–26 seasons. Evaluated with a season-by-season walk-forward backtest: each holdout season is scored using a model that has never seen it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="honest-results">
+    <h2>An Honest Note on Results</h2>
+    <div class="callout">
+      <p><strong>Straight-up win accuracy backtests at 62–68% per season.</strong> Against-the-spread accuracy backtests at <strong>47–52%</strong>, essentially a coin flip. That's expected: the betting line already includes nearly everything this model knows, and more.</p>
+      <p><strong>The model doesn't know who is playing.</strong> Injuries, load management and trades only show up after they've changed a team's results. In the NBA, one missing star can swing a game by several points, so check the injury report before reading much into a big disagreement with Vegas.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>Educational project — not affiliated with the NBA. Team names/logos are used for identification only. Not betting advice.</p>
+    <p><a href="https://github.com/jonacardiel/nba-game-predictor" target="_blank" rel="noopener">Source on GitHub</a></p>
+  </footer>
+
+</main>
+
+<script src="app.js?v=2026-12-22.3"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+{
+  "generated": "2026-12-22T23:55:20.603742+00:00",
+  "backtest_by_season": [
+    {
+      "n_games": 1059,
+      "win_accuracy": 0.6506137866,
+      "win_log_loss": 0.6258700195,
+      "n_ats_games": 1038,
+      "ats_accuracy": 0.5192678227,
+      "season": 2020
+    },
+    {
+      "n_games": 1080,
+      "win_accuracy": 0.6185185185,
+      "win_log_loss": 0.6496048908,
+      "n_ats_games": 1067,
+      "ats_accuracy": 0.5032802249,
+      "season": 2021
+    },
+    {
+      "n_games": 1230,
+      "win_accuracy": 0.6487804878,
+      "win_log_loss": 0.6404685053,
+      "n_ats_games": 1208,
+      "ats_accuracy": 0.4735099338,
+      "season": 2022
+    },
+    {
+      "n_games": 1230,
+      "win_accuracy": 0.6398373984,
+      "win_log_loss": 0.6412667199,
+      "n_ats_games": 1203,
+      "ats_accuracy": 0.4970906068,
+      "season": 2023
+    },
+    {
+      "n_games": 1230,
+      "win_accuracy": 0.6520325203,
+      "win_log_loss": 0.6098789914,
+      "n_ats_games": 1215,
+      "ats_accuracy": 0.495473251,
+      "season": 2024
+    },
+    {
+      "n_games": 1230,
+      "win_accuracy": 0.6593495935,
+      "win_log_loss": 0.6068676445,
+      "n_ats_games": 1229,
+      "ats_accuracy": 0.5085435313,
+      "season": 2025
+    },
+    {
+      "n_games": 1230,
+      "win_accuracy": 0.6837398374,
+      "win_log_loss": 0.6004310283,
+      "n_ats_games": 1228,
+      "ats_accuracy": 0.4885993485,
+      "season": 2026
+    }
+  ],
+  "current_season": 2027,
+  "current_season_scorecard": {
+    "games_played": 434,
+    "straight_up_record": "278-156",
+    "straight_up_pct": 0.641,
+    "ats_record": "227-207",
+    "ats_pct": 0.523
+  }
+}

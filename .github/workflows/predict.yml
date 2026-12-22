@@ -1,0 +1,47 @@
+name: Daily predictions
+
+on:
+  schedule:
+    # Daily 16:00 UTC (~11am ET) — last night is final and most of tonight's lines are posted.
+    - cron: "0 16 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-predictions
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip list | grep -iE "^(pandas|numpy|scikit-learn) "
+
+      - name: Check core rules
+        run: python tests/check_core.py
+
+      - name: Generate site data
+        # One retry: data downloads occasionally time out.
+        run: python export_web.py || (echo "Export failed; retrying in 60s..." && sleep 60 && python export_web.py)
+
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/ data/spreads.csv
+          git diff --cached --quiet && echo "No changes to commit." || git commit -m "Update daily predictions [automated]"
+          # Someone may have pushed while this ran; replay on top instead of failing the push.
+          git pull --rebase
+          git push
