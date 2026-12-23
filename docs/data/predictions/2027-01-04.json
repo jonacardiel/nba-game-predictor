@@ -61,7 +61,7 @@
         "home_b2b": 0.0,
         "home_rest": 3.0,
         "home_off_rating_rank": 17,
-        "home_def_rating_rank": 18,
+        "home_def_rating_rank": 17,
         "home_pace_rank": 21,
         "away_off_rating": 110.584,
         "away_def_rating": 108.631,
@@ -81,8 +81,8 @@
       "home_color": "#b4975a",
       "gameday": "2027-01-04",
       "gametime": "20:00",
-      "win_prob_home": 0.371,
-      "pred_margin_home": -3.773,
+      "win_prob_home": 0.363,
+      "pred_margin_home": -4.0,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -91,22 +91,22 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 108.8,
-        "home_def_rating": 114.422,
-        "home_pace": 102.648,
+        "home_off_rating": 108.786,
+        "home_def_rating": 114.407,
+        "home_pace": 102.662,
         "home_b2b": 0.0,
         "home_rest": 2.0,
         "home_off_rating_rank": 24,
         "home_def_rating_rank": 24,
         "home_pace_rank": 5,
-        "away_off_rating": 111.788,
-        "away_def_rating": 111.237,
-        "away_pace": 101.651,
+        "away_off_rating": 112.316,
+        "away_def_rating": 111.495,
+        "away_pace": 101.543,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 15,
-        "away_def_rating_rank": 13,
-        "away_pace_rank": 10
+        "away_off_rating_rank": 13,
+        "away_def_rating_rank": 15,
+        "away_pace_rank": 12
       }
     },
     {
@@ -132,7 +132,7 @@
         "home_pace": 100.104,
         "home_b2b": 0.0,
         "home_rest": 2.0,
-        "home_off_rating_rank": 11,
+        "home_off_rating_rank": 12,
         "home_def_rating_rank": 20,
         "home_pace_rank": 22,
         "away_off_rating": 114.895,
@@ -212,11 +212,11 @@
         "away_pace": 98.465,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 14,
+        "away_off_rating_rank": 16,
         "away_def_rating_rank": 5,
         "away_pace_rank": 29
       }
     }
   ],
-  "last_updated": "2026-12-22T23:55:16.959575+00:00"
+  "last_updated": "2026-12-23T16:13:21.013433+00:00"
 }

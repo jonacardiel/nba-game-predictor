@@ -9,8 +9,8 @@
       "home_color": "#c8102e",
       "gameday": "2027-02-01",
       "gametime": "19:00",
-      "win_prob_home": 0.773,
-      "pred_margin_home": 9.601,
+      "win_prob_home": 0.767,
+      "pred_margin_home": 9.29,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -27,12 +27,12 @@
         "home_off_rating_rank": 21,
         "home_def_rating_rank": 6,
         "home_pace_rank": 3,
-        "away_off_rating": 107.962,
-        "away_def_rating": 115.29,
-        "away_pace": 100.87,
+        "away_off_rating": 108.017,
+        "away_def_rating": 114.962,
+        "away_pace": 100.821,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 29,
+        "away_off_rating_rank": 28,
         "away_def_rating_rank": 28,
         "away_pace_rank": 18
       }
@@ -61,11 +61,11 @@
         "home_b2b": 0.0,
         "home_rest": 2.0,
         "home_off_rating_rank": 17,
-        "home_def_rating_rank": 18,
+        "home_def_rating_rank": 17,
         "home_pace_rank": 21,
-        "away_off_rating": 108.8,
-        "away_def_rating": 114.422,
-        "away_pace": 102.648,
+        "away_off_rating": 108.786,
+        "away_def_rating": 114.407,
+        "away_pace": 102.662,
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 24,
@@ -104,7 +104,7 @@
         "away_pace": 98.465,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 14,
+        "away_off_rating_rank": 16,
         "away_def_rating_rank": 5,
         "away_pace_rank": 29
       }
@@ -141,7 +141,7 @@
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 6,
-        "away_def_rating_rank": 14,
+        "away_def_rating_rank": 13,
         "away_pace_rank": 1
       }
     },
@@ -154,7 +154,7 @@
       "gameday": "2027-02-01",
       "gametime": "20:00",
       "win_prob_home": 0.206,
-      "pred_margin_home": -10.044,
+      "pred_margin_home": -10.043,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -170,15 +170,15 @@
         "home_rest": 2.0,
         "home_off_rating_rank": 27,
         "home_def_rating_rank": 30,
-        "home_pace_rank": 12,
-        "away_off_rating": 113.171,
-        "away_def_rating": 109.553,
-        "away_pace": 101.034,
+        "home_pace_rank": 11,
+        "away_off_rating": 113.156,
+        "away_def_rating": 109.539,
+        "away_pace": 101.047,
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 10,
-        "away_def_rating_rank": 10,
-        "away_pace_rank": 17
+        "away_def_rating_rank": 9,
+        "away_pace_rank": 15
       }
     },
     {
@@ -214,7 +214,7 @@
         "away_rest": 2.0,
         "away_off_rating_rank": 7,
         "away_def_rating_rank": 25,
-        "away_pace_rank": 11
+        "away_pace_rank": 10
       }
     },
     {
@@ -225,8 +225,8 @@
       "home_color": "#fdb927",
       "gameday": "2027-02-01",
       "gametime": "22:00",
-      "win_prob_home": 0.313,
-      "pred_margin_home": -6.152,
+      "win_prob_home": 0.306,
+      "pred_margin_home": -6.407,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -235,14 +235,14 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 111.766,
-        "home_def_rating": 111.876,
-        "home_pace": 101.118,
+        "home_off_rating": 112.003,
+        "home_def_rating": 112.384,
+        "home_pace": 101.028,
         "home_b2b": 0.0,
         "home_rest": 2.0,
-        "home_off_rating_rank": 16,
-        "home_def_rating_rank": 17,
-        "home_pace_rank": 14,
+        "home_off_rating_rank": 14,
+        "home_def_rating_rank": 18,
+        "home_pace_rank": 17,
         "away_off_rating": 115.047,
         "away_def_rating": 105.432,
         "away_pace": 101.043,
@@ -254,5 +254,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-22T23:55:18.020943+00:00"
+  "last_updated": "2026-12-23T16:13:21.298676+00:00"
 }

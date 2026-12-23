@@ -9,8 +9,8 @@
       "home_color": "#c8102e",
       "gameday": "2027-01-26",
       "gametime": "19:00",
-      "win_prob_home": 0.645,
-      "pred_margin_home": 4.468,
+      "win_prob_home": 0.65,
+      "pred_margin_home": 4.598,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -19,12 +19,12 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 112.05,
-        "home_def_rating": 107.453,
-        "home_pace": 99.577,
+        "home_off_rating": 112.65,
+        "home_def_rating": 107.896,
+        "home_pace": 99.426,
         "home_b2b": 0.0,
         "home_rest": 2.0,
-        "home_off_rating_rank": 13,
+        "home_off_rating_rank": 11,
         "home_def_rating_rank": 4,
         "home_pace_rank": 26,
         "away_off_rating": 110.584,
@@ -96,7 +96,7 @@
         "home_pace": 98.465,
         "home_b2b": 0.0,
         "home_rest": 2.0,
-        "home_off_rating_rank": 14,
+        "home_off_rating_rank": 16,
         "home_def_rating_rank": 5,
         "home_pace_rank": 29,
         "away_off_rating": 112.445,
@@ -104,7 +104,7 @@
         "away_pace": 100.104,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 11,
+        "away_off_rating_rank": 12,
         "away_def_rating_rank": 20,
         "away_pace_rank": 22
       }
@@ -118,7 +118,7 @@
       "gameday": "2027-01-26",
       "gametime": "20:00",
       "win_prob_home": 0.634,
-      "pred_margin_home": 4.032,
+      "pred_margin_home": 4.033,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -135,13 +135,13 @@
         "home_off_rating_rank": 3,
         "home_def_rating_rank": 1,
         "home_pace_rank": 16,
-        "away_off_rating": 117.461,
-        "away_def_rating": 109.531,
-        "away_pace": 99.809,
+        "away_off_rating": 117.445,
+        "away_def_rating": 109.515,
+        "away_pace": 99.823,
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 1,
-        "away_def_rating_rank": 9,
+        "away_def_rating_rank": 8,
         "away_pace_rank": 24
       }
     },
@@ -178,7 +178,7 @@
         "away_rest": 3.0,
         "away_off_rating_rank": 27,
         "away_def_rating_rank": 30,
-        "away_pace_rank": 12
+        "away_pace_rank": 11
       }
     },
     {
@@ -189,8 +189,8 @@
       "home_color": "#e03a3e",
       "gameday": "2027-01-26",
       "gametime": "22:00",
-      "win_prob_home": 0.777,
-      "pred_margin_home": 9.733,
+      "win_prob_home": 0.771,
+      "pred_margin_home": 9.421,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -207,12 +207,12 @@
         "home_off_rating_rank": 20,
         "home_def_rating_rank": 7,
         "home_pace_rank": 7,
-        "away_off_rating": 107.962,
-        "away_def_rating": 115.29,
-        "away_pace": 100.87,
+        "away_off_rating": 108.017,
+        "away_def_rating": 114.962,
+        "away_pace": 100.821,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 29,
+        "away_off_rating_rank": 28,
         "away_def_rating_rank": 28,
         "away_pace_rank": 18
       }
@@ -225,8 +225,8 @@
       "home_color": "#fdb927",
       "gameday": "2027-01-26",
       "gametime": "23:00",
-      "win_prob_home": 0.593,
-      "pred_margin_home": 2.683,
+      "win_prob_home": 0.602,
+      "pred_margin_home": 2.993,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -243,16 +243,16 @@
         "home_off_rating_rank": 2,
         "home_def_rating_rank": 12,
         "home_pace_rank": 13,
-        "away_off_rating": 113.288,
-        "away_def_rating": 109.071,
-        "away_pace": 100.82,
+        "away_off_rating": 113.573,
+        "away_def_rating": 109.746,
+        "away_pace": 100.635,
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 8,
-        "away_def_rating_rank": 8,
+        "away_def_rating_rank": 10,
         "away_pace_rank": 19
       }
     }
   ],
-  "last_updated": "2026-12-22T23:55:17.799356+00:00"
+  "last_updated": "2026-12-23T16:13:21.233591+00:00"
 }

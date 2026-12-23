@@ -33,7 +33,7 @@
         "away_b2b": 0.0,
         "away_rest": 3.0,
         "away_off_rating_rank": 17,
-        "away_def_rating_rank": 18,
+        "away_def_rating_rank": 17,
         "away_pace_rank": 21
       }
     },
@@ -62,7 +62,7 @@
         "home_rest": 4.0,
         "home_off_rating_rank": 5,
         "home_def_rating_rank": 21,
-        "home_pace_rank": 15,
+        "home_pace_rank": 14,
         "away_off_rating": 113.208,
         "away_def_rating": 107.007,
         "away_pace": 102.367,
@@ -140,7 +140,7 @@
         "away_pace": 98.465,
         "away_b2b": 0.0,
         "away_rest": 3.0,
-        "away_off_rating_rank": 14,
+        "away_off_rating_rank": 16,
         "away_def_rating_rank": 5,
         "away_pace_rank": 29
       }
@@ -153,8 +153,8 @@
       "home_color": "#fdb927",
       "gameday": "2027-03-07",
       "gametime": "22:00",
-      "win_prob_home": 0.349,
-      "pred_margin_home": -4.771,
+      "win_prob_home": 0.342,
+      "pred_margin_home": -5.025,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -163,21 +163,21 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 111.766,
-        "home_def_rating": 111.876,
-        "home_pace": 101.118,
+        "home_off_rating": 112.003,
+        "home_def_rating": 112.384,
+        "home_pace": 101.028,
         "home_b2b": 0.0,
         "home_rest": 3.0,
-        "home_off_rating_rank": 16,
-        "home_def_rating_rank": 17,
-        "home_pace_rank": 14,
-        "away_off_rating": 117.461,
-        "away_def_rating": 109.531,
-        "away_pace": 99.809,
+        "home_off_rating_rank": 14,
+        "home_def_rating_rank": 18,
+        "home_pace_rank": 17,
+        "away_off_rating": 117.445,
+        "away_def_rating": 109.515,
+        "away_pace": 99.823,
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 1,
-        "away_def_rating_rank": 9,
+        "away_def_rating_rank": 8,
         "away_pace_rank": 24
       }
     },
@@ -218,5 +218,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-22T23:55:19.138354+00:00"
+  "last_updated": "2026-12-23T16:13:21.573063+00:00"
 }

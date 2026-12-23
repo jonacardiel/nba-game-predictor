@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "generated": "2026-12-23T00:20:13.990467+00:00",
+  "generated": "2026-12-23T16:13:23.834414+00:00",
   "checkpoints": [
     "Oct 20",
     "Oct 26",
@@ -28,7 +28,7 @@
         0.0119,
         0.007,
         0.0073,
-        0.0067
+        0.0059
       ],
       "playoff": [
         0.7554,
@@ -41,11 +41,11 @@
         0.9842,
         0.9825,
         0.977,
-        0.9729
+        0.974
       ],
       "record": "17-11",
-      "proj_wins": 47.4,
-      "sos_remaining_rank": 27,
+      "proj_wins": 47.3,
+      "sos_remaining_rank": 28,
       "name": "Atlanta Hawks",
       "color": "#c8102e",
       "colors": [
@@ -78,10 +78,10 @@
         0.0015,
         0.0054,
         0.0048,
-        0.0109
+        0.0116
       ],
       "record": "11-18",
-      "proj_wins": 30.4,
+      "proj_wins": 30.5,
       "sos_remaining_rank": 13,
       "name": "Brooklyn Nets",
       "color": "#ffffff",
@@ -101,7 +101,7 @@
         0.2669,
         0.2866,
         0.3744,
-        0.3682
+        0.3678
       ],
       "playoff": [
         0.9987,
@@ -117,7 +117,7 @@
         1.0
       ],
       "record": "21-8",
-      "proj_wins": 59.4,
+      "proj_wins": 59.5,
       "sos_remaining_rank": 18,
       "name": "Boston Celtics",
       "color": "#008348",
@@ -151,11 +151,11 @@
         0.0111,
         0.0077,
         0.0284,
-        0.0402
+        0.0496
       ],
       "record": "10-18",
-      "proj_wins": 32.4,
-      "sos_remaining_rank": 8,
+      "proj_wins": 32.5,
+      "sos_remaining_rank": 7,
       "name": "Charlotte Hornets",
       "color": "#008ca8",
       "colors": [
@@ -186,12 +186,12 @@
         0.0494,
         0.0373,
         0.0446,
-        0.07,
-        0.0497
+        0.0701,
+        0.0554
       ],
       "record": "12-17",
-      "proj_wins": 33.2,
-      "sos_remaining_rank": 25,
+      "proj_wins": 33.1,
+      "sos_remaining_rank": 26,
       "name": "Chicago Bulls",
       "color": "#ce1141",
       "colors": [
@@ -210,7 +210,7 @@
         0.001,
         0.0001,
         0.0,
-        0.0005
+        0.0001
       ],
       "playoff": [
         0.9329,
@@ -222,11 +222,11 @@
         0.776,
         0.6146,
         0.3072,
-        0.335,
-        0.376
+        0.3349,
+        0.3926
       ],
       "record": "13-17",
-      "proj_wins": 38.3,
+      "proj_wins": 38.2,
       "sos_remaining_rank": 24,
       "name": "Cleveland Cavaliers",
       "color": "#bc945c",
@@ -258,11 +258,11 @@
         0.2545,
         0.1667,
         0.2872,
-        0.4963,
-        0.463
+        0.4962,
+        0.5601
       ],
-      "record": "16-11",
-      "proj_wins": 43.6,
+      "record": "17-11",
+      "proj_wins": 44.6,
       "sos_remaining_rank": 10,
       "name": "Dallas Mavericks",
       "color": "#0064b1",
@@ -296,10 +296,10 @@
         0.6474,
         0.5116,
         0.3963,
-        0.5727
+        0.5765
       ],
       "record": "15-12",
-      "proj_wins": 44.5,
+      "proj_wins": 44.4,
       "sos_remaining_rank": 16,
       "name": "Denver Nuggets",
       "color": "#fec524",
@@ -319,7 +319,7 @@
         0.0713,
         0.0606,
         0.0417,
-        0.0392
+        0.0474
       ],
       "playoff": [
         0.9992,
@@ -332,10 +332,10 @@
         0.9992,
         0.9993,
         0.9955,
-        0.9972
+        0.9976
       ],
-      "record": "16-12",
-      "proj_wins": 50.2,
+      "record": "17-12",
+      "proj_wins": 51.0,
       "sos_remaining_rank": 29,
       "name": "Detroit Pistons",
       "color": "#c8102e",
@@ -355,7 +355,7 @@
         0.0,
         0.0003,
         0.0001,
-        0.0
+        0.0001
       ],
       "playoff": [
         0.3921,
@@ -368,11 +368,11 @@
         0.2786,
         0.512,
         0.3224,
-        0.2864
+        0.2187
       ],
-      "record": "15-13",
-      "proj_wins": 41.8,
-      "sos_remaining_rank": 12,
+      "record": "15-14",
+      "proj_wins": 40.9,
+      "sos_remaining_rank": 11,
       "name": "Golden State Warriors",
       "color": "#fdb927",
       "colors": [
@@ -390,8 +390,8 @@
         0.1647,
         0.1809,
         0.1519,
-        0.1491,
-        0.1579
+        0.1492,
+        0.1501
       ],
       "playoff": [
         0.9924,
@@ -404,7 +404,7 @@
         1.0,
         1.0,
         0.9998,
-        0.9997
+        0.9998
       ],
       "record": "21-8",
       "proj_wins": 57.7,
@@ -439,8 +439,8 @@
         0.0316,
         0.0746,
         0.2066,
-        0.3001,
-        0.25
+        0.3002,
+        0.2623
       ],
       "record": "12-17",
       "proj_wins": 36.8,
@@ -499,7 +499,7 @@
         0.0204,
         0.0164,
         0.0302,
-        0.0262
+        0.0274
       ],
       "playoff": [
         0.7883,
@@ -512,10 +512,10 @@
         0.9957,
         0.9897,
         0.9987,
-        0.9985
+        0.9991
       ],
       "record": "23-6",
-      "proj_wins": 55.7,
+      "proj_wins": 55.8,
       "sos_remaining_rank": 4,
       "name": "Los Angeles Lakers",
       "color": "#fdb927",
@@ -535,7 +535,7 @@
         0.012,
         0.0128,
         0.0062,
-        0.008
+        0.0075
       ],
       "playoff": [
         0.0054,
@@ -548,7 +548,7 @@
         0.9661,
         0.9631,
         0.9046,
-        0.9158
+        0.9183
       ],
       "record": "20-11",
       "proj_wins": 48.9,
@@ -571,7 +571,7 @@
         0.0036,
         0.0082,
         0.0149,
-        0.0135
+        0.011
       ],
       "playoff": [
         0.7628,
@@ -584,10 +584,10 @@
         0.9725,
         0.9891,
         0.995,
-        0.9959
+        0.9967
       ],
       "record": "20-9",
-      "proj_wins": 50.4,
+      "proj_wins": 50.3,
       "sos_remaining_rank": 21,
       "name": "Miami Heat",
       "color": "#98002e",
@@ -623,7 +623,7 @@
         0.0
       ],
       "record": "5-26",
-      "proj_wins": 19.8,
+      "proj_wins": 19.7,
       "sos_remaining_rank": 30,
       "name": "Milwaukee Bucks",
       "color": "#eee1c6",
@@ -642,8 +642,8 @@
         0.1041,
         0.1001,
         0.0926,
-        0.0576,
-        0.045
+        0.0575,
+        0.0507
       ],
       "playoff": [
         0.9077,
@@ -656,10 +656,10 @@
         0.9997,
         0.9997,
         0.9973,
-        0.9927
+        0.9921
       ],
       "record": "20-10",
-      "proj_wins": 52.9,
+      "proj_wins": 53.0,
       "sos_remaining_rank": 5,
       "name": "Minnesota Timberwolves",
       "color": "#79bc43",
@@ -695,7 +695,7 @@
         0.0
       ],
       "record": "8-23",
-      "proj_wins": 24.7,
+      "proj_wins": 24.8,
       "sos_remaining_rank": 2,
       "name": "New Orleans Pelicans",
       "color": "#b4975a",
@@ -715,7 +715,7 @@
         0.02,
         0.0212,
         0.0177,
-        0.0158
+        0.0131
       ],
       "playoff": [
         0.9946,
@@ -728,7 +728,7 @@
         0.974,
         0.9769,
         0.9787,
-        0.9605
+        0.9606
       ],
       "record": "15-14",
       "proj_wins": 45.9,
@@ -751,7 +751,7 @@
         0.006,
         0.008,
         0.0105,
-        0.0085
+        0.0065
       ],
       "playoff": [
         1.0,
@@ -764,11 +764,11 @@
         0.8257,
         0.8691,
         0.8578,
-        0.8383
+        0.7797
       ],
-      "record": "15-13",
-      "proj_wins": 47.3,
-      "sos_remaining_rank": 6,
+      "record": "15-14",
+      "proj_wins": 46.2,
+      "sos_remaining_rank": 8,
       "name": "Oklahoma City Thunder",
       "color": "#007ac1",
       "colors": [
@@ -788,7 +788,7 @@
         0.0003,
         0.0009,
         0.0006,
-        0.0026
+        0.0016
       ],
       "playoff": [
         0.4554,
@@ -801,10 +801,10 @@
         0.5982,
         0.7136,
         0.712,
-        0.8109
+        0.8303
       ],
       "record": "15-13",
-      "proj_wins": 42.9,
+      "proj_wins": 43.0,
       "sos_remaining_rank": 9,
       "name": "Orlando Magic",
       "color": "#9ca0a3",
@@ -824,7 +824,7 @@
         0.0026,
         0.0012,
         0.0005,
-        0.0002
+        0.0006
       ],
       "playoff": [
         0.3062,
@@ -837,7 +837,7 @@
         0.9827,
         0.9484,
         0.9042,
-        0.8573
+        0.8662
       ],
       "record": "19-10",
       "proj_wins": 44.1,
@@ -860,7 +860,7 @@
         0.0,
         0.0,
         0.0,
-        0.0001
+        0.0002
       ],
       "playoff": [
         0.7453,
@@ -872,12 +872,12 @@
         0.1081,
         0.1499,
         0.0419,
-        0.1995,
-        0.243
+        0.1996,
+        0.255
       ],
       "record": "15-14",
       "proj_wins": 41.2,
-      "sos_remaining_rank": 11,
+      "sos_remaining_rank": 12,
       "name": "Phoenix Suns",
       "color": "#e56020",
       "colors": [
@@ -896,7 +896,7 @@
         0.0098,
         0.0023,
         0.0027,
-        0.0026
+        0.0013
       ],
       "playoff": [
         0.4148,
@@ -909,11 +909,11 @@
         0.9677,
         0.825,
         0.8272,
-        0.6899
+        0.7007
       ],
       "record": "17-12",
       "proj_wins": 45.6,
-      "sos_remaining_rank": 7,
+      "sos_remaining_rank": 6,
       "name": "Portland Trail Blazers",
       "color": "#e03a3e",
       "colors": [
@@ -968,7 +968,7 @@
         0.2898,
         0.3251,
         0.2847,
-        0.3018
+        0.306
       ],
       "playoff": [
         1.0,
@@ -1004,7 +1004,7 @@
         0.0029,
         0.0043,
         0.0009,
-        0.0016
+        0.0011
       ],
       "playoff": [
         0.8146,
@@ -1016,12 +1016,12 @@
         0.8539,
         0.7453,
         0.8139,
-        0.6986,
-        0.6775
+        0.6985,
+        0.6015
       ],
-      "record": "12-16",
-      "proj_wins": 40.9,
-      "sos_remaining_rank": 28,
+      "record": "12-17",
+      "proj_wins": 40.0,
+      "sos_remaining_rank": 25,
       "name": "Toronto Raptors",
       "color": "#d91244",
       "colors": [
@@ -1057,7 +1057,7 @@
       ],
       "record": "7-23",
       "proj_wins": 24.8,
-      "sos_remaining_rank": 26,
+      "sos_remaining_rank": 27,
       "name": "Utah Jazz",
       "color": "#79a3dc",
       "colors": [
@@ -1089,10 +1089,10 @@
         0.0046,
         0.0047,
         0.0007,
-        0.001
+        0.0016
       ],
-      "record": "10-19",
-      "proj_wins": 27.3,
+      "record": "11-19",
+      "proj_wins": 28.5,
       "sos_remaining_rank": 23,
       "name": "Washington Wizards",
       "color": "#e31837",

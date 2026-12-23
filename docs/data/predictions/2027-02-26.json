@@ -34,7 +34,7 @@
         "away_rest": 1.0,
         "away_off_rating_rank": 7,
         "away_def_rating_rank": 25,
-        "away_pace_rank": 11
+        "away_pace_rank": 10
       }
     },
     {
@@ -45,8 +45,8 @@
       "home_color": "#d91244",
       "gameday": "2027-02-26",
       "gametime": "19:30",
-      "win_prob_home": 0.638,
-      "pred_margin_home": 3.796,
+      "win_prob_home": 0.631,
+      "pred_margin_home": 3.603,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -55,13 +55,13 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 112.24,
-        "home_def_rating": 111.368,
-        "home_pace": 99.792,
+        "home_off_rating": 111.969,
+        "home_def_rating": 111.316,
+        "home_pace": 99.786,
         "home_b2b": 0.0,
         "home_rest": 7.0,
-        "home_off_rating_rank": 12,
-        "home_def_rating_rank": 15,
+        "home_off_rating_rank": 15,
+        "home_def_rating_rank": 14,
         "home_pace_rank": 25,
         "away_off_rating": 110.584,
         "away_def_rating": 108.631,
@@ -118,7 +118,7 @@
       "gameday": "2027-02-26",
       "gametime": "20:00",
       "win_prob_home": 0.736,
-      "pred_margin_home": 7.612,
+      "pred_margin_home": 7.613,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -135,14 +135,14 @@
         "home_off_rating_rank": 3,
         "home_def_rating_rank": 1,
         "home_pace_rank": 16,
-        "away_off_rating": 113.171,
-        "away_def_rating": 109.553,
-        "away_pace": 101.034,
+        "away_off_rating": 113.156,
+        "away_def_rating": 109.539,
+        "away_pace": 101.047,
         "away_b2b": 0.0,
         "away_rest": 7.0,
         "away_off_rating_rank": 10,
-        "away_def_rating_rank": 10,
-        "away_pace_rank": 17
+        "away_def_rating_rank": 9,
+        "away_pace_rank": 15
       }
     },
     {
@@ -154,7 +154,7 @@
       "gameday": "2027-02-26",
       "gametime": "20:30",
       "win_prob_home": 0.873,
-      "pred_margin_home": 14.015,
+      "pred_margin_home": 14.014,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -163,13 +163,13 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 117.461,
-        "home_def_rating": 109.531,
-        "home_pace": 99.809,
+        "home_off_rating": 117.445,
+        "home_def_rating": 109.515,
+        "home_pace": 99.823,
         "home_b2b": 0.0,
         "home_rest": 7.0,
         "home_off_rating_rank": 1,
-        "home_def_rating_rank": 9,
+        "home_def_rating_rank": 8,
         "home_pace_rank": 24,
         "away_off_rating": 108.77,
         "away_def_rating": 111.544,
@@ -206,7 +206,7 @@
         "home_rest": 7.0,
         "home_off_rating_rank": 5,
         "home_def_rating_rank": 21,
-        "home_pace_rank": 15,
+        "home_pace_rank": 14,
         "away_off_rating": 115.427,
         "away_def_rating": 110.608,
         "away_pace": 101.215,
@@ -225,8 +225,8 @@
       "home_color": "#e03a3e",
       "gameday": "2027-02-26",
       "gametime": "22:00",
-      "win_prob_home": 0.694,
-      "pred_margin_home": 5.981,
+      "win_prob_home": 0.687,
+      "pred_margin_home": 5.753,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -243,16 +243,16 @@
         "home_off_rating_rank": 20,
         "home_def_rating_rank": 7,
         "home_pace_rank": 7,
-        "away_off_rating": 111.788,
-        "away_def_rating": 111.237,
-        "away_pace": 101.651,
+        "away_off_rating": 112.316,
+        "away_def_rating": 111.495,
+        "away_pace": 101.543,
         "away_b2b": 1.0,
         "away_rest": 1.0,
-        "away_off_rating_rank": 15,
-        "away_def_rating_rank": 13,
-        "away_pace_rank": 10
+        "away_off_rating_rank": 13,
+        "away_def_rating_rank": 15,
+        "away_pace_rank": 12
       }
     }
   ],
-  "last_updated": "2026-12-22T23:55:18.819978+00:00"
+  "last_updated": "2026-12-23T16:13:21.485822+00:00"
 }

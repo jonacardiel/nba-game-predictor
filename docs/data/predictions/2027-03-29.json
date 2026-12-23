@@ -62,14 +62,14 @@
         "home_rest": 4.0,
         "home_off_rating_rank": 7,
         "home_def_rating_rank": 25,
-        "home_pace_rank": 11,
+        "home_pace_rank": 10,
         "away_off_rating": 113.976,
         "away_def_rating": 111.283,
         "away_pace": 104.261,
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 6,
-        "away_def_rating_rank": 14,
+        "away_def_rating_rank": 13,
         "away_pace_rank": 1
       }
     },
@@ -81,8 +81,8 @@
       "home_color": "#c8102e",
       "gameday": "2027-03-29",
       "gametime": "19:00",
-      "win_prob_home": 0.81,
-      "pred_margin_home": 11.044,
+      "win_prob_home": 0.813,
+      "pred_margin_home": 11.174,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -91,12 +91,12 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 112.05,
-        "home_def_rating": 107.453,
-        "home_pace": 99.577,
+        "home_off_rating": 112.65,
+        "home_def_rating": 107.896,
+        "home_pace": 99.426,
         "home_b2b": 0.0,
         "home_rest": 2.0,
-        "home_off_rating_rank": 13,
+        "home_off_rating_rank": 11,
         "home_def_rating_rank": 4,
         "home_pace_rank": 26,
         "away_off_rating": 108.001,
@@ -104,7 +104,7 @@
         "away_pace": 100.506,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 28,
+        "away_off_rating_rank": 29,
         "away_def_rating_rank": 22,
         "away_pace_rank": 20
       }
@@ -117,8 +117,8 @@
       "home_color": "#ffffff",
       "gameday": "2027-03-29",
       "gametime": "19:30",
-      "win_prob_home": 0.343,
-      "pred_margin_home": -5.082,
+      "win_prob_home": 0.348,
+      "pred_margin_home": -4.866,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -135,14 +135,14 @@
         "home_off_rating_rank": 23,
         "home_def_rating_rank": 23,
         "home_pace_rank": 23,
-        "away_off_rating": 111.766,
-        "away_def_rating": 111.876,
-        "away_pace": 101.118,
+        "away_off_rating": 112.003,
+        "away_def_rating": 112.384,
+        "away_pace": 101.028,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 16,
-        "away_def_rating_rank": 17,
-        "away_pace_rank": 14
+        "away_off_rating_rank": 14,
+        "away_def_rating_rank": 18,
+        "away_pace_rank": 17
       }
     },
     {
@@ -189,8 +189,8 @@
       "home_color": "#eee1c6",
       "gameday": "2027-03-29",
       "gametime": "20:00",
-      "win_prob_home": 0.327,
-      "pred_margin_home": -5.111,
+      "win_prob_home": 0.32,
+      "pred_margin_home": -5.34,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -206,15 +206,15 @@
         "home_rest": 2.0,
         "home_off_rating_rank": 27,
         "home_def_rating_rank": 30,
-        "home_pace_rank": 12,
-        "away_off_rating": 111.788,
-        "away_def_rating": 111.237,
-        "away_pace": 101.651,
+        "home_pace_rank": 11,
+        "away_off_rating": 112.316,
+        "away_def_rating": 111.495,
+        "away_pace": 101.543,
         "away_b2b": 1.0,
         "away_rest": 1.0,
-        "away_off_rating_rank": 15,
-        "away_def_rating_rank": 13,
-        "away_pace_rank": 10
+        "away_off_rating_rank": 13,
+        "away_def_rating_rank": 15,
+        "away_pace_rank": 12
       }
     },
     {
@@ -248,7 +248,7 @@
         "away_pace": 100.104,
         "away_b2b": 1.0,
         "away_rest": 1.0,
-        "away_off_rating_rank": 11,
+        "away_off_rating_rank": 12,
         "away_def_rating_rank": 20,
         "away_pace_rank": 22
       }
@@ -286,9 +286,9 @@
         "away_rest": 1.0,
         "away_off_rating_rank": 5,
         "away_def_rating_rank": 21,
-        "away_pace_rank": 15
+        "away_pace_rank": 14
       }
     }
   ],
-  "last_updated": "2026-12-22T23:55:20.092368+00:00"
+  "last_updated": "2026-12-23T16:13:21.790159+00:00"
 }
