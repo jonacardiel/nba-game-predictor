@@ -1,6 +1,8 @@
 const LOGO_DIR = "assets/logos";
 
 let daysManifest = null;
+let selectedDay = null;
+let calendarMonth = null; // "YYYY-MM"
 let historyData = {};
 
 function logoPath(team) {
@@ -383,7 +385,8 @@ function renderGames(payload) {
 }
 
 async function loadDay(date) {
-  const btn = document.getElementById("run-btn");
+  selectedDay = date;
+  renderDayNav();
   const loadingScreen = document.getElementById("loading-screen");
   const gamesList = document.getElementById("games-list");
   const status = document.getElementById("console-status");
@@ -393,7 +396,6 @@ async function loadDay(date) {
   // wiping to blank — the fetch is a local JSON file and typically resolves fast.
   const hasExistingContent = gamesList.children.length > 0;
 
-  btn.disabled = true;
   status.textContent = "";
   if (hasExistingContent) {
     gamesList.classList.add("is-refreshing");
@@ -405,36 +407,82 @@ async function loadDay(date) {
     const res = await fetch(`data/predictions/${date}.json`, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const payload = await res.json();
+    if (date !== selectedDay) return; // a later click already moved on
     renderGames(payload);
   } catch (err) {
     console.error(err);
+    if (date !== selectedDay) return;
     status.textContent = `Couldn't load ${fmtDay(date)} — data may not be generated yet.`;
   } finally {
-    loadingScreen.hidden = true;
-    gamesList.classList.remove("is-refreshing");
-    btn.disabled = false;
+    if (date === selectedDay) {
+      loadingScreen.hidden = true;
+      gamesList.classList.remove("is-refreshing");
+    }
   }
 }
 
-function populateDaySelect(manifest) {
-  const select = document.getElementById("day-select");
-  select.innerHTML = "";
-  let group = null;
-  manifest.days.forEach(({ date, games, status }) => {
-    const month = new Date(`${date}T12:00:00`).toLocaleDateString(undefined, { month: "long", year: "numeric" });
-    if (group?.label !== month) {
-      group = document.createElement("optgroup");
-      group.label = month;
-      select.appendChild(group);
-    }
-    const opt = document.createElement("option");
-    opt.value = date;
-    const weekday = new Date(`${date}T12:00:00`).toLocaleDateString(undefined, { weekday: "short" });
-    const tag = date === manifest.current_day ? "· up next" : status === "final" ? "✓" : status === "live" ? "●" : "";
-    opt.textContent = `${weekday}, ${fmtDay(date)} (${games} game${games === 1 ? "" : "s"}) ${tag}`.trim();
-    opt.selected = date === manifest.current_day;
-    group.appendChild(opt);
-  });
+// Prev/next step between days that have games, so they skip the empty ones.
+function stepDay(step) {
+  const { days } = daysManifest;
+  return days[days.findIndex((d) => d.date === selectedDay) + step]?.date;
+}
+
+function renderDayNav() {
+  document.getElementById("day-toggle").textContent =
+    new Date(`${selectedDay}T12:00:00`).toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" });
+  document.getElementById("day-prev").disabled = !stepDay(-1);
+  document.getElementById("day-next").disabled = !stepDay(1);
+  calendarMonth = selectedDay.slice(0, 7);
+  renderCalendar();
+}
+
+function seasonMonths() {
+  return [...new Set(daysManifest.days.map((d) => d.date.slice(0, 7)))];
+}
+
+function renderCalendar() {
+  const months = seasonMonths();
+  document.getElementById("month-prev").disabled = calendarMonth === months[0];
+  document.getElementById("month-next").disabled = calendarMonth === months[months.length - 1];
+
+  const [year, month] = calendarMonth.split("-").map(Number);
+  const first = new Date(year, month - 1, 1);
+  document.getElementById("cal-month").textContent = first.toLocaleDateString(undefined, { month: "long", year: "numeric" });
+
+  const gamesOn = new Map(daysManifest.days.map((d) => [d.date, d.games]));
+  const grid = document.getElementById("cal-days");
+  grid.replaceChildren();
+  for (let day = 1; day <= new Date(year, month, 0).getDate(); day++) {
+    const date = `${calendarMonth}-${String(day).padStart(2, "0")}`;
+    const games = gamesOn.get(date) || 0;
+    const upNext = date === daysManifest.current_day;
+    const label = games ? `${games} game${games === 1 ? "" : "s"}` : "no games";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "cal-day" + (upNext ? " is-up-next" : "");
+    btn.disabled = !games;
+    btn.setAttribute("aria-label", `${fmtLongDay(date)}, ${label}${upNext ? ", up next" : ""}`);
+    btn.setAttribute("aria-pressed", String(date === selectedDay));
+    btn.innerHTML = `${day}<small>${games ? label : ""}</small>`;
+    if (day === 1) btn.style.gridColumnStart = first.getDay() + 1;
+    btn.addEventListener("click", () => {
+      toggleCalendar(false);
+      document.getElementById("day-toggle").focus();
+      loadDay(date);
+    });
+    grid.appendChild(btn);
+  }
+}
+
+function toggleCalendar(open) {
+  document.getElementById("calendar").hidden = !open;
+  document.getElementById("day-toggle").setAttribute("aria-expanded", String(open));
+}
+
+function stepMonth(step) {
+  const months = seasonMonths();
+  calendarMonth = months[months.indexOf(calendarMonth) + step];
+  renderCalendar();
 }
 
 async function initConsole() {
@@ -445,9 +493,12 @@ async function initConsole() {
   daysManifest = await manifestRes.json();
   historyData = historyRes && historyRes.ok ? await historyRes.json() : {};
 
-  populateDaySelect(daysManifest);
-  const select = document.getElementById("day-select");
-  document.getElementById("run-btn").addEventListener("click", () => loadDay(select.value));
+  const onClick = (id, handler) => document.getElementById(id).addEventListener("click", handler);
+  onClick("day-prev", () => loadDay(stepDay(-1)));
+  onClick("day-next", () => loadDay(stepDay(1)));
+  onClick("day-toggle", () => toggleCalendar(document.getElementById("calendar").hidden));
+  onClick("month-prev", () => stepMonth(-1));
+  onClick("month-next", () => stepMonth(1));
 
   await loadDay(daysManifest.current_day);
 }

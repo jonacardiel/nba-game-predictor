@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;600;700&family=Roboto+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <!-- Bump ?v= on every CSS/JS change so browsers don't pair new HTML with a cached old file. -->
-<link rel="stylesheet" href="style.css?v=2026-12-22.3">
+<link rel="stylesheet" href="style.css?v=2026-12-23.1">
 </head>
 <body>
 
@@ -43,14 +43,19 @@
 
   <section id="predictions">
     <div class="console">
-      <div class="console-row">
-        <div class="field">
-          <label for="day-select">Game day</label>
-          <select id="day-select"></select>
+      <div class="day-nav">
+        <button id="day-prev" class="btn-ghost" type="button">&lsaquo; Prev<span class="day-word"> day</span></button>
+        <button id="day-toggle" class="btn-ghost" type="button" aria-expanded="false" aria-controls="calendar">Pick a day</button>
+        <button id="day-next" class="btn-ghost" type="button">Next<span class="day-word"> day</span> &rsaquo;</button>
+      </div>
+      <div id="calendar" class="calendar" hidden>
+        <div class="cal-head">
+          <button id="month-prev" class="btn-ghost" type="button" aria-label="Previous month">&lsaquo;</button>
+          <span id="cal-month" aria-live="polite"></span>
+          <button id="month-next" class="btn-ghost" type="button" aria-label="Next month">&rsaquo;</button>
         </div>
-        <button id="run-btn" class="btn-run">
-          <span class="btn-label">Run Predictions</span>
-        </button>
+        <div class="cal-grid cal-weekdays" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+        <div id="cal-days" class="cal-grid"></div>
       </div>
       <div id="console-status" class="console-status muted"></div>
     </div>
@@ -142,6 +147,6 @@
 
 </main>
 
-<script src="app.js?v=2026-12-22.3"></script>
+<script src="app.js?v=2026-12-23.1"></script>
 </body>
 </html>

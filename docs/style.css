@@ -117,56 +117,37 @@ section h2 {
 
 /* Console (game-day control bar) */
 .console { padding: 16px 18px; }
-.console-row {
-  display: flex;
-  align-items: flex-end;
-  gap: 14px;
-  flex-wrap: wrap;
-}
-.field { display: flex; flex-direction: column; gap: 6px; }
-.field label {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-secondary);
-}
-.field select {
-  background: var(--bg-primary);
-  border: 1px solid var(--border);
-  color: var(--text-primary);
-  font-family: var(--font-mono);
-  font-size: 0.88rem;
-  padding: 8px 32px 8px 12px;
-  border-radius: var(--radius);
-  min-width: 140px;
-  appearance: none;
-  cursor: pointer;
-  background-image: linear-gradient(45deg, transparent 50%, var(--text-secondary) 50%), linear-gradient(135deg, var(--text-secondary) 50%, transparent 50%);
-  background-position: calc(100% - 16px) center, calc(100% - 11px) center;
-  background-size: 5px 5px, 5px 5px;
-  background-repeat: no-repeat;
-}
-.field select:focus { border-color: var(--accent); }
-.field select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.day-nav { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; }
+.day-nav .btn-ghost { padding: 9px 16px; }
+#day-toggle { background: var(--bg-primary); }
+#day-toggle::after { content: " \25BE"; color: var(--accent); }
+#day-toggle[aria-expanded="true"]::after { content: " \25B4"; }
 
-.btn-run {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.05rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #111;
-  background: var(--accent);
-  border: none;
+.calendar { max-width: 560px; margin: 16px auto 0; }
+.cal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.cal-head .btn-ghost { min-width: 44px; padding: 7px 0; }
+#cal-month { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.cal-weekdays { margin-bottom: 4px; text-align: center; font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-secondary); }
+.cal-day {
+  min-height: 48px;
+  padding: 4px 0;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-primary);
+  background: var(--bg-surface-hover);
+  border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 8px 20px;
   cursor: pointer;
 }
-.btn-run:hover { background: #ffe033; }
-.btn-run:active { background: #e6bf00; transform: scale(0.97); }
-.btn-run:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.btn-run:disabled { opacity: 0.5; cursor: default; }
+.cal-day small { display: block; font-size: 0.65rem; font-weight: 400; color: var(--text-secondary); }
+.cal-day:hover, .cal-day.is-up-next { border-color: var(--accent); }
+.cal-day:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cal-day[aria-pressed="true"] { background: var(--accent); color: #111; }
+.cal-day[aria-pressed="true"] small { color: #111; }
+.cal-day:disabled { background: transparent; border-color: transparent; color: var(--text-secondary); opacity: 0.45; cursor: default; }
 
 .console-status { margin-top: 10px; font-family: var(--font-mono); font-size: 0.78rem; min-height: 1em; color: var(--bad); }
 
@@ -680,6 +661,10 @@ section h2 {
 @media (max-width: 640px) {
   .play-in .bk-round-games { grid-template-columns: minmax(0, 1fr); }
   .how-grid { grid-template-columns: 1fr; }
+  .day-word { display: none; }
+  .day-nav .btn-ghost { min-width: 0; padding: 9px 12px; }
+  .cal-day small { font-size: 0; }
+  .cal-day:not(:disabled) small::before { content: "\2022"; font-size: 0.8rem; }
   .games-list { grid-template-columns: 1fr; }
   .title-race-legend { grid-template-columns: 1fr; }
   .bk-round-games { grid-template-columns: 1fr; }
