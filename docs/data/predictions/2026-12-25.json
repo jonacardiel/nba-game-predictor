@@ -83,10 +83,10 @@
       "gametime": "17:00",
       "win_prob_home": 0.714,
       "pred_margin_home": 6.909,
-      "spread_line": 3.5,
+      "spread_line": 1.5,
       "ats_pick": "HOME",
-      "covers_by": 3.409,
-      "ats_cover_prob_home": 0.481,
+      "covers_by": 5.409,
+      "ats_cover_prob_home": 0.478,
       "home_score": null,
       "away_score": null,
       "final": false,
@@ -119,10 +119,10 @@
       "gametime": "20:00",
       "win_prob_home": 0.637,
       "pred_margin_home": 4.218,
-      "spread_line": 5.5,
+      "spread_line": 4.5,
       "ats_pick": "AWAY",
-      "covers_by": -1.282,
-      "ats_cover_prob_home": 0.506,
+      "covers_by": -0.282,
+      "ats_cover_prob_home": 0.505,
       "home_score": null,
       "away_score": null,
       "final": false,
@@ -155,10 +155,10 @@
       "gametime": "22:30",
       "win_prob_home": 0.483,
       "pred_margin_home": -0.329,
-      "spread_line": -2.5,
+      "spread_line": -4.5,
       "ats_pick": "HOME",
-      "covers_by": 2.171,
-      "ats_cover_prob_home": 0.5,
+      "covers_by": 4.171,
+      "ats_cover_prob_home": 0.497,
       "home_score": null,
       "away_score": null,
       "final": false,
@@ -182,5 +182,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-24T16:13:12.927812+00:00"
+  "last_updated": "2026-12-25T16:12:45.474749+00:00"
 }
