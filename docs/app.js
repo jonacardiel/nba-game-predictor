@@ -852,12 +852,17 @@ function buildRaceChart() {
     svg.appendChild(label);
   }
 
-  const minLabelGap = 40;
-  const every = Math.max(1, Math.ceil(minLabelGap / (n > 1 ? plotW / (n - 1) : plotW)));
+  // Weekly dots while they fit; once a long season crowds them, one per month plus "Now".
+  const weekly = n === 1 || plotW / (n - 1) >= 40;
+  const month = (i) => data.checkpoints[i]?.slice(0, 3);
+  const isKey = (i) => weekly || month(i) !== month(i - 1);
+  let lastLabelX = -Infinity;
   data.checkpoints.forEach((cp, i) => {
-    if (i % every !== 0 && i !== n - 1) return;
+    const crowded = i < n - 1 && (x(i) - lastLabelX < 32 || x(n - 1) - x(i) < 32);
+    if (!isKey(i) || crowded) return;
+    lastLabelX = x(i);
     const label = svgEl("text", { x: x(i), y: height - 8, "text-anchor": "middle", class: "chart-axis" });
-    label.textContent = cp;
+    label.textContent = weekly ? cp : month(i);
     svg.appendChild(label);
   });
 
@@ -870,7 +875,7 @@ function buildRaceChart() {
     const line = svgEl("polyline", { fill: "none", stroke: team.color, "stroke-width": 2.5,
       "stroke-linejoin": "round", "stroke-linecap": "round" });
     const dots = team.title.map((v, i) => {
-      const dot = svgEl("circle", { cx: x(i), cy: y(v), r: 3, fill: team.color });
+      const dot = svgEl("circle", { cx: x(i), cy: y(v), r: 3, fill: isKey(i) ? team.color : "transparent" }); // still hoverable
       const title = svgEl("title");
       title.textContent = `${team.abbr} · ${data.checkpoints[i]}: ${oddsLabel(v)} to win the title`;
       dot.appendChild(title);
