@@ -60,7 +60,7 @@
         "home_pace": 103.157,
         "home_b2b": 0.0,
         "home_rest": 2.0,
-        "home_off_rating_rank": 19,
+        "home_off_rating_rank": 20,
         "home_def_rating_rank": 5,
         "home_pace_rank": 3,
         "away_off_rating": 111.819,
@@ -68,8 +68,8 @@
         "away_pace": 99.732,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 15,
-        "away_def_rating_rank": 17,
+        "away_off_rating_rank": 13,
+        "away_def_rating_rank": 16,
         "away_pace_rank": 25
       }
     },
@@ -81,8 +81,8 @@
       "home_color": "#fdb927",
       "gameday": "2027-02-16",
       "gametime": "22:00",
-      "win_prob_home": 0.75,
-      "pred_margin_home": 8.257,
+      "win_prob_home": 0.734,
+      "pred_margin_home": 7.645,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -91,12 +91,12 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 115.155,
-        "home_def_rating": 111.054,
-        "home_pace": 101.295,
+        "home_off_rating": 114.873,
+        "home_def_rating": 111.447,
+        "home_pace": 101.255,
         "home_b2b": 0.0,
         "home_rest": 4.0,
-        "home_off_rating_rank": 2,
+        "home_off_rating_rank": 3,
         "home_def_rating_rank": 12,
         "home_pace_rank": 13,
         "away_off_rating": 110.973,
@@ -104,7 +104,7 @@
         "away_pace": 103.82,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 20,
+        "away_off_rating_rank": 21,
         "away_def_rating_rank": 24,
         "away_pace_rank": 2
       }
@@ -140,7 +140,7 @@
         "away_pace": 102.444,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 24,
+        "away_off_rating_rank": 25,
         "away_def_rating_rank": 25,
         "away_pace_rank": 5
       }
@@ -182,5 +182,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-24T16:13:13.560969+00:00"
+  "last_updated": "2026-12-26T16:11:09.974781+00:00"
 }
