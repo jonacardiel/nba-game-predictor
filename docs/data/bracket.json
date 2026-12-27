@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "generated": "2026-12-26T16:11:11.757173+00:00",
+  "generated": "2026-12-27T16:11:31.717595+00:00",
   "teams": {
     "DET": {
       "name": "Detroit Pistons",
@@ -262,7 +262,7 @@
             "away": "CLE",
             "home_seed": 7,
             "away_seed": 8,
-            "p_home": 0.5783,
+            "p_home": 0.5861,
             "winner": "ORL"
           }
         },
@@ -273,7 +273,7 @@
             "away": "TOR",
             "home_seed": 9,
             "away_seed": 10,
-            "p_home": 0.5462,
+            "p_home": 0.5582,
             "winner": "IND"
           }
         },
@@ -284,7 +284,7 @@
             "away": "IND",
             "home_seed": 8,
             "away_seed": 9,
-            "p_home": 0.5576,
+            "p_home": 0.5543,
             "winner": "CLE"
           }
         }
@@ -312,7 +312,7 @@
             "away": "ORL",
             "home_seed": 2,
             "away_seed": 7,
-            "p_home": 0.7229,
+            "p_home": 0.7187,
             "winner": "DET"
           },
           {
@@ -320,7 +320,7 @@
             "away": "NYK",
             "home_seed": 3,
             "away_seed": 6,
-            "p_home": 0.5121,
+            "p_home": 0.5023,
             "winner": "ATL"
           }
         ],
@@ -338,7 +338,7 @@
             "away": "ATL",
             "home_seed": 2,
             "away_seed": 3,
-            "p_home": 0.6088,
+            "p_home": 0.6265,
             "winner": "DET"
           }
         ],
@@ -348,7 +348,7 @@
             "away": "DET",
             "home_seed": 1,
             "away_seed": 2,
-            "p_home": 0.8356,
+            "p_home": 0.8303,
             "winner": "BOS"
           }
         ]
@@ -397,7 +397,7 @@
             "away": "DAL",
             "home_seed": 7,
             "away_seed": 8,
-            "p_home": 0.5953,
+            "p_home": 0.5896,
             "winner": "DEN"
           }
         },
@@ -405,10 +405,10 @@
           "name": "9 vs 10",
           "game": {
             "home": "POR",
-            "away": "PHX",
+            "away": "GSW",
             "home_seed": 9,
             "away_seed": 10,
-            "p_home": 0.6358,
+            "p_home": 0.6192,
             "winner": "POR"
           }
         },
@@ -419,7 +419,7 @@
             "away": "POR",
             "home_seed": 8,
             "away_seed": 9,
-            "p_home": 0.5413,
+            "p_home": 0.5559,
             "winner": "DAL"
           }
         }
@@ -431,7 +431,7 @@
             "away": "DAL",
             "home_seed": 1,
             "away_seed": 8,
-            "p_home": 0.9058,
+            "p_home": 0.9003,
             "winner": "SAS"
           },
           {
@@ -439,7 +439,7 @@
             "away": "MEM",
             "home_seed": 4,
             "away_seed": 5,
-            "p_home": 0.605,
+            "p_home": 0.58,
             "winner": "MIN"
           },
           {
@@ -465,7 +465,7 @@
             "away": "MIN",
             "home_seed": 1,
             "away_seed": 4,
-            "p_home": 0.7254,
+            "p_home": 0.7252,
             "winner": "SAS"
           },
           {
@@ -483,7 +483,7 @@
             "away": "HOU",
             "home_seed": 1,
             "away_seed": 2,
-            "p_home": 0.5702,
+            "p_home": 0.5701,
             "winner": "SAS"
           }
         ]
@@ -493,48 +493,48 @@
   "finals": {
     "east": "BOS",
     "west": "SAS",
-    "p_east": 0.5026,
+    "p_east": 0.5027,
     "winner": "BOS"
   },
   "odds": {
     "ATL": {
       "conf": "East",
-      "record": "18-11",
-      "proj_wins": 48.8,
+      "record": "18-12",
+      "proj_wins": 47.9,
       "seed_probs": [
-        0.0054,
-        0.3308,
-        0.286,
-        0.1829,
-        0.0984,
-        0.0531,
-        0.0211,
-        0.0123
+        0.0024,
+        0.2395,
+        0.2806,
+        0.2014,
+        0.1332,
+        0.0748,
+        0.0338,
+        0.0195
       ],
-      "playoff": 0.99,
-      "semis": 0.6098,
-      "conf_finals": 0.2618,
-      "conf_title": 0.0601,
-      "title": 0.0135
+      "playoff": 0.9852,
+      "semis": 0.5862,
+      "conf_finals": 0.2247,
+      "conf_title": 0.0479,
+      "title": 0.0109
     },
     "BKN": {
       "conf": "East",
-      "record": "11-19",
-      "proj_wins": 30.4,
+      "record": "12-19",
+      "proj_wins": 31.1,
       "seed_probs": [
         0.0,
         0.0,
         0.0,
         0.0,
-        0.0002,
+        0.0001,
         0.0004,
-        0.0019,
-        0.0068
+        0.0037,
+        0.0078
       ],
-      "playoff": 0.0093,
-      "semis": 0.0002,
-      "conf_finals": 0.0,
-      "conf_title": 0.0,
+      "playoff": 0.012,
+      "semis": 0.0007,
+      "conf_finals": 0.0001,
+      "conf_title": 0.0001,
       "title": 0.0
     },
     "BOS": {
@@ -542,59 +542,59 @@
       "record": "23-8",
       "proj_wins": 60.8,
       "seed_probs": [
-        0.9862,
-        0.0122,
-        0.0014,
+        0.9896,
+        0.0095,
+        0.0006,
         0.0002,
-        0.0,
+        0.0001,
         0.0,
         0.0,
         0.0
       ],
       "playoff": 1.0,
-      "semis": 0.9382,
-      "conf_finals": 0.8375,
-      "conf_title": 0.7349,
-      "title": 0.4505
+      "semis": 0.9371,
+      "conf_finals": 0.8422,
+      "conf_title": 0.7365,
+      "title": 0.4432
     },
     "CHA": {
       "conf": "East",
-      "record": "11-18",
-      "proj_wins": 34.0,
+      "record": "12-18",
+      "proj_wins": 34.9,
       "seed_probs": [
         0.0,
-        0.0,
-        0.0002,
-        0.0004,
-        0.0026,
-        0.0068,
-        0.0213,
-        0.0462
+        0.0001,
+        0.0001,
+        0.001,
+        0.0043,
+        0.0097,
+        0.0325,
+        0.0658
       ],
-      "playoff": 0.0775,
-      "semis": 0.0082,
-      "conf_finals": 0.0026,
-      "conf_title": 0.0002,
+      "playoff": 0.1135,
+      "semis": 0.0117,
+      "conf_finals": 0.0038,
+      "conf_title": 0.0004,
       "title": 0.0
     },
     "CHI": {
       "conf": "East",
-      "record": "13-17",
-      "proj_wins": 35.1,
+      "record": "13-18",
+      "proj_wins": 34.5,
       "seed_probs": [
         0.0,
         0.0,
-        0.0004,
-        0.0018,
-        0.003,
-        0.0086,
-        0.0348,
-        0.0677
+        0.0001,
+        0.0011,
+        0.0026,
+        0.0055,
+        0.0255,
+        0.0509
       ],
-      "playoff": 0.1163,
-      "semis": 0.0109,
-      "conf_finals": 0.0034,
-      "conf_title": 0.0002,
+      "playoff": 0.0857,
+      "semis": 0.0087,
+      "conf_finals": 0.0017,
+      "conf_title": 0.0,
       "title": 0.0
     },
     "CLE": {
@@ -603,79 +603,79 @@
       "proj_wins": 39.2,
       "seed_probs": [
         0.0,
-        0.0012,
-        0.006,
-        0.0165,
-        0.0421,
-        0.0779,
-        0.1516,
-        0.1852
+        0.0015,
+        0.0062,
+        0.0181,
+        0.0413,
+        0.0772,
+        0.1493,
+        0.1763
       ],
-      "playoff": 0.4805,
-      "semis": 0.1129,
-      "conf_finals": 0.0337,
-      "conf_title": 0.0052,
-      "title": 0.0007
+      "playoff": 0.4699,
+      "semis": 0.1098,
+      "conf_finals": 0.0304,
+      "conf_title": 0.0044,
+      "title": 0.0006
     },
     "DAL": {
       "conf": "West",
-      "record": "18-11",
-      "proj_wins": 45.2,
+      "record": "19-11",
+      "proj_wins": 45.9,
       "seed_probs": [
-        0.0,
-        0.0008,
-        0.0113,
-        0.0363,
-        0.0695,
-        0.1127,
-        0.1794,
-        0.1943
+        0.0001,
+        0.0014,
+        0.0164,
+        0.0418,
+        0.0834,
+        0.1503,
+        0.1923,
+        0.1922
       ],
-      "playoff": 0.6043,
-      "semis": 0.1076,
-      "conf_finals": 0.0199,
-      "conf_title": 0.0034,
-      "title": 0.0002
+      "playoff": 0.6779,
+      "semis": 0.1323,
+      "conf_finals": 0.0253,
+      "conf_title": 0.0041,
+      "title": 0.0004
     },
     "DEN": {
       "conf": "West",
       "record": "17-12",
       "proj_wins": 46.7,
       "seed_probs": [
-        0.0001,
-        0.0022,
-        0.0284,
-        0.066,
-        0.1164,
-        0.1723,
-        0.1967,
-        0.1736
+        0.0002,
+        0.003,
+        0.0261,
+        0.061,
+        0.1139,
+        0.1805,
+        0.2049,
+        0.1763
       ],
-      "playoff": 0.7557,
-      "semis": 0.1974,
-      "conf_finals": 0.0493,
-      "conf_title": 0.0093,
-      "title": 0.002
+      "playoff": 0.7659,
+      "semis": 0.1943,
+      "conf_finals": 0.047,
+      "conf_title": 0.0104,
+      "title": 0.0018
     },
     "DET": {
       "conf": "East",
-      "record": "17-13",
-      "proj_wins": 49.4,
+      "record": "18-13",
+      "proj_wins": 50.0,
       "seed_probs": [
-        0.0067,
-        0.4188,
-        0.2741,
-        0.1604,
-        0.0757,
-        0.037,
-        0.0156,
-        0.0067
+        0.0073,
+        0.5098,
+        0.2504,
+        0.1235,
+        0.0627,
+        0.0292,
+        0.0099,
+        0.0041
       ],
-      "playoff": 0.995,
-      "semis": 0.7068,
-      "conf_finals": 0.384,
-      "conf_title": 0.1069,
-      "title": 0.0258
+      "playoff": 0.9969,
+      "semis": 0.7197,
+      "conf_finals": 0.4327,
+      "conf_title": 0.1204,
+      "title": 0.0344
     },
     "GSW": {
       "conf": "West",
@@ -684,63 +684,63 @@
       "seed_probs": [
         0.0,
         0.0,
-        0.0001,
-        0.0007,
-        0.0025,
-        0.0071,
-        0.0297,
-        0.086
+        0.0,
+        0.0004,
+        0.0012,
+        0.006,
+        0.03,
+        0.0983
       ],
-      "playoff": 0.1261,
-      "semis": 0.0085,
-      "conf_finals": 0.0019,
-      "conf_title": 0.0003,
-      "title": 0.0002
+      "playoff": 0.1359,
+      "semis": 0.0097,
+      "conf_finals": 0.0021,
+      "conf_title": 0.0,
+      "title": 0.0
     },
     "HOU": {
       "conf": "West",
       "record": "22-8",
       "proj_wins": 58.7,
       "seed_probs": [
-        0.266,
-        0.5675,
-        0.1175,
-        0.0346,
-        0.0106,
-        0.0028,
-        0.0007,
-        0.0003
+        0.2614,
+        0.5599,
+        0.1257,
+        0.0379,
+        0.0119,
+        0.0026,
+        0.0005,
+        0.0
       ],
-      "playoff": 1.0,
-      "semis": 0.8343,
-      "conf_finals": 0.6208,
-      "conf_title": 0.3393,
-      "title": 0.1777
+      "playoff": 0.9999,
+      "semis": 0.8285,
+      "conf_finals": 0.6159,
+      "conf_title": 0.3321,
+      "title": 0.1679
     },
     "IND": {
       "conf": "East",
-      "record": "13-17",
-      "proj_wins": 38.5,
+      "record": "14-17",
+      "proj_wins": 39.1,
       "seed_probs": [
         0.0,
-        0.0008,
-        0.0039,
-        0.0128,
-        0.0353,
-        0.0618,
-        0.1326,
-        0.164
+        0.001,
+        0.0058,
+        0.0187,
+        0.0395,
+        0.0773,
+        0.1383,
+        0.1784
       ],
-      "playoff": 0.4112,
-      "semis": 0.0916,
-      "conf_finals": 0.0284,
-      "conf_title": 0.0037,
-      "title": 0.0006
+      "playoff": 0.459,
+      "semis": 0.1023,
+      "conf_finals": 0.0283,
+      "conf_title": 0.0043,
+      "title": 0.0004
     },
     "LAC": {
       "conf": "West",
-      "record": "6-23",
-      "proj_wins": 25.1,
+      "record": "6-24",
+      "proj_wins": 24.2,
       "seed_probs": [
         0.0,
         0.0,
@@ -760,62 +760,62 @@
     "LAL": {
       "conf": "West",
       "record": "23-8",
-      "proj_wins": 52.5,
+      "proj_wins": 52.6,
       "seed_probs": [
-        0.0127,
-        0.0789,
-        0.3281,
-        0.2488,
-        0.1661,
-        0.0894,
-        0.0368,
-        0.0218
+        0.0094,
+        0.0826,
+        0.3141,
+        0.2457,
+        0.177,
+        0.0967,
+        0.0352,
+        0.0213
       ],
-      "playoff": 0.9826,
-      "semis": 0.4672,
-      "conf_finals": 0.125,
-      "conf_title": 0.0345,
-      "title": 0.0093
+      "playoff": 0.982,
+      "semis": 0.4525,
+      "conf_finals": 0.112,
+      "conf_title": 0.0305,
+      "title": 0.0082
     },
     "MEM": {
       "conf": "West",
-      "record": "21-11",
-      "proj_wins": 50.3,
+      "record": "22-11",
+      "proj_wins": 51.0,
       "seed_probs": [
-        0.0033,
-        0.0251,
-        0.1475,
-        0.2134,
-        0.2316,
-        0.1696,
-        0.0995,
-        0.0593
+        0.0045,
+        0.0369,
+        0.179,
+        0.2376,
+        0.2403,
+        0.1521,
+        0.0827,
+        0.0378
       ],
-      "playoff": 0.9493,
-      "semis": 0.4431,
-      "conf_finals": 0.1306,
-      "conf_title": 0.0401,
-      "title": 0.0109
+      "playoff": 0.9709,
+      "semis": 0.5063,
+      "conf_finals": 0.169,
+      "conf_title": 0.0598,
+      "title": 0.0201
     },
     "MIA": {
       "conf": "East",
       "record": "20-11",
-      "proj_wins": 46.6,
+      "proj_wins": 46.5,
       "seed_probs": [
-        0.0013,
-        0.1391,
-        0.2055,
-        0.2331,
-        0.1821,
-        0.1184,
-        0.0494,
-        0.0359
+        0.0005,
+        0.1359,
+        0.218,
+        0.2296,
+        0.173,
+        0.1183,
+        0.0583,
+        0.0321
       ],
-      "playoff": 0.9648,
-      "semis": 0.4393,
-      "conf_finals": 0.1129,
-      "conf_title": 0.0201,
-      "title": 0.0023
+      "playoff": 0.9657,
+      "semis": 0.4441,
+      "conf_finals": 0.115,
+      "conf_title": 0.0189,
+      "title": 0.0028
     },
     "MIL": {
       "conf": "East",
@@ -842,25 +842,25 @@
       "record": "21-11",
       "proj_wins": 52.1,
       "seed_probs": [
-        0.0069,
-        0.0669,
-        0.2865,
-        0.2662,
-        0.1791,
-        0.1008,
-        0.0531,
-        0.0271
+        0.0097,
+        0.0641,
+        0.262,
+        0.2679,
+        0.1963,
+        0.1078,
+        0.0506,
+        0.0267
       ],
-      "playoff": 0.9866,
-      "semis": 0.6246,
-      "conf_finals": 0.2398,
-      "conf_title": 0.095,
-      "title": 0.0344
+      "playoff": 0.9851,
+      "semis": 0.5976,
+      "conf_finals": 0.227,
+      "conf_title": 0.09,
+      "title": 0.0334
     },
     "NOP": {
       "conf": "West",
-      "record": "8-24",
-      "proj_wins": 24.3,
+      "record": "8-25",
+      "proj_wins": 23.8,
       "seed_probs": [
         0.0,
         0.0,
@@ -880,127 +880,127 @@
     "NYK": {
       "conf": "East",
       "record": "15-16",
-      "proj_wins": 44.0,
+      "proj_wins": 43.9,
       "seed_probs": [
-        0.0001,
-        0.0375,
-        0.0822,
-        0.1473,
+        0.0,
+        0.0366,
+        0.083,
+        0.1464,
+        0.1887,
         0.1958,
-        0.2094,
-        0.1496,
-        0.0886
+        0.1586,
+        0.0972
       ],
-      "playoff": 0.9105,
-      "semis": 0.4761,
-      "conf_finals": 0.1806,
-      "conf_title": 0.0464,
-      "title": 0.0106
+      "playoff": 0.9063,
+      "semis": 0.4694,
+      "conf_finals": 0.1708,
+      "conf_title": 0.0432,
+      "title": 0.0085
     },
     "OKC": {
       "conf": "West",
       "record": "17-14",
       "proj_wins": 47.6,
       "seed_probs": [
-        0.0004,
-        0.0046,
-        0.0423,
-        0.0986,
-        0.1502,
-        0.2131,
-        0.1957,
-        0.143
+        0.0001,
+        0.0034,
+        0.043,
+        0.0874,
+        0.1396,
+        0.2195,
+        0.2122,
+        0.1458
       ],
-      "playoff": 0.8479,
-      "semis": 0.321,
-      "conf_finals": 0.1041,
-      "conf_title": 0.031,
-      "title": 0.0076
+      "playoff": 0.851,
+      "semis": 0.3102,
+      "conf_finals": 0.1003,
+      "conf_title": 0.0289,
+      "title": 0.007
     },
     "ORL": {
       "conf": "East",
-      "record": "15-14",
-      "proj_wins": 41.7,
+      "record": "16-14",
+      "proj_wins": 42.4,
       "seed_probs": [
         0.0,
-        0.0107,
-        0.0301,
-        0.0645,
-        0.1232,
-        0.1688,
-        0.1933,
-        0.1488
+        0.0156,
+        0.0453,
+        0.085,
+        0.1355,
+        0.1832,
+        0.1906,
+        0.1398
       ],
-      "playoff": 0.7394,
-      "semis": 0.2474,
-      "conf_finals": 0.0753,
-      "conf_title": 0.0116,
-      "title": 0.0019
+      "playoff": 0.795,
+      "semis": 0.2828,
+      "conf_finals": 0.0799,
+      "conf_title": 0.0131,
+      "title": 0.0022
     },
     "PHI": {
       "conf": "East",
       "record": "20-11",
       "proj_wins": 44.5,
       "seed_probs": [
-        0.0003,
-        0.0471,
-        0.1053,
-        0.1675,
-        0.2092,
-        0.1983,
-        0.1029,
-        0.0704
+        0.0002,
+        0.0496,
+        0.1069,
+        0.1678,
+        0.202,
+        0.1867,
+        0.1035,
+        0.0778
       ],
-      "playoff": 0.901,
-      "semis": 0.2723,
-      "conf_finals": 0.0562,
-      "conf_title": 0.0072,
-      "title": 0.0004
+      "playoff": 0.8945,
+      "semis": 0.2651,
+      "conf_finals": 0.052,
+      "conf_title": 0.0079,
+      "title": 0.0008
     },
     "PHX": {
       "conf": "West",
-      "record": "15-15",
-      "proj_wins": 39.7,
+      "record": "15-16",
+      "proj_wins": 39.0,
       "seed_probs": [
         0.0,
         0.0,
-        0.0002,
-        0.0002,
-        0.0035,
-        0.0085,
-        0.0302,
-        0.0902
+        0.0001,
+        0.0003,
+        0.0012,
+        0.007,
+        0.0229,
+        0.0853
       ],
-      "playoff": 0.1328,
-      "semis": 0.0092,
-      "conf_finals": 0.0016,
-      "conf_title": 0.0002,
+      "playoff": 0.1168,
+      "semis": 0.0076,
+      "conf_finals": 0.0012,
+      "conf_title": 0.0,
       "title": 0.0
     },
     "POR": {
       "conf": "West",
-      "record": "17-13",
-      "proj_wins": 45.2,
+      "record": "17-14",
+      "proj_wins": 44.1,
       "seed_probs": [
-        0.0001,
-        0.0006,
-        0.009,
-        0.0298,
-        0.0691,
-        0.1235,
-        0.1782,
-        0.2044
+        0.0,
+        0.0003,
+        0.0047,
+        0.0136,
+        0.0337,
+        0.0773,
+        0.1687,
+        0.2163
       ],
-      "playoff": 0.6147,
-      "semis": 0.1208,
-      "conf_finals": 0.0265,
-      "conf_title": 0.005,
-      "title": 0.0006
+      "playoff": 0.5146,
+      "semis": 0.089,
+      "conf_finals": 0.0209,
+      "conf_title": 0.0029,
+      "title": 0.0005
     },
     "SAC": {
       "conf": "West",
       "record": "4-25",
-      "proj_wins": 16.3,
+      "proj_wins": 16.1,
       "seed_probs": [
         0.0,
         0.0,
@@ -1022,45 +1022,45 @@
       "record": "27-6",
       "proj_wins": 61.5,
       "seed_probs": [
-        0.7105,
-        0.2534,
-        0.0291,
-        0.0054,
-        0.0014,
+        0.7146,
+        0.2484,
+        0.0289,
+        0.0064,
+        0.0015,
         0.0002,
         0.0,
         0.0
       ],
       "playoff": 1.0,
-      "semis": 0.8663,
-      "conf_finals": 0.6805,
-      "conf_title": 0.4419,
-      "title": 0.2505
+      "semis": 0.872,
+      "conf_finals": 0.6793,
+      "conf_title": 0.4413,
+      "title": 0.2565
     },
     "TOR": {
       "conf": "East",
-      "record": "12-18",
-      "proj_wins": 38.3,
+      "record": "12-19",
+      "proj_wins": 37.5,
       "seed_probs": [
         0.0,
-        0.0018,
-        0.0049,
-        0.0126,
-        0.0324,
-        0.0595,
-        0.1258,
-        0.1668
+        0.0009,
+        0.003,
+        0.0072,
+        0.017,
+        0.0418,
+        0.0952,
+        0.1484
       ],
-      "playoff": 0.4038,
-      "semis": 0.0862,
-      "conf_finals": 0.0236,
-      "conf_title": 0.0035,
-      "title": 0.0003
+      "playoff": 0.3135,
+      "semis": 0.0624,
+      "conf_finals": 0.0184,
+      "conf_title": 0.0029,
+      "title": 0.0004
     },
     "UTA": {
       "conf": "West",
-      "record": "8-23",
-      "proj_wins": 26.2,
+      "record": "8-24",
+      "proj_wins": 25.8,
       "seed_probs": [
         0.0,
         0.0,
@@ -1079,20 +1079,20 @@
     },
     "WAS": {
       "conf": "East",
-      "record": "11-20",
-      "proj_wins": 28.1,
+      "record": "12-20",
+      "proj_wins": 29.4,
       "seed_probs": [
         0.0,
         0.0,
         0.0,
         0.0,
         0.0,
-        0.0,
         0.0001,
-        0.0006
+        0.0008,
+        0.0019
       ],
-      "playoff": 0.0007,
-      "semis": 0.0001,
+      "playoff": 0.0028,
+      "semis": 0.0,
       "conf_finals": 0.0,
       "conf_title": 0.0,
       "title": 0.0
