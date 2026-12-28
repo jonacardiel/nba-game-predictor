@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T16:11:29.842008+00:00",
+  "generated": "2026-12-28T16:13:13.303085+00:00",
   "backtest_by_season": [
     {
       "n_games": 1059,
@@ -60,10 +60,10 @@
   ],
   "current_season": 2027,
   "current_season_scorecard": {
-    "games_played": 465,
-    "straight_up_record": "296-169",
-    "straight_up_pct": 0.637,
-    "ats_record": "239-226",
-    "ats_pct": 0.514
+    "games_played": 477,
+    "straight_up_record": "305-172",
+    "straight_up_pct": 0.639,
+    "ats_record": "247-230",
+    "ats_pct": 0.518
   }
 }
