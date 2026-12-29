@@ -60,7 +60,7 @@
         "home_pace": 101.998,
         "home_b2b": 0.0,
         "home_rest": 2.0,
-        "home_off_rating_rank": 18,
+        "home_off_rating_rank": 17,
         "home_def_rating_rank": 15,
         "home_pace_rank": 8,
         "away_off_rating": 110.835,
@@ -105,7 +105,7 @@
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 16,
-        "away_def_rating_rank": 18,
+        "away_def_rating_rank": 19,
         "away_pace_rank": 21
       }
     },
@@ -117,8 +117,8 @@
       "home_color": "#e56020",
       "gameday": "2027-02-03",
       "gametime": "21:00",
-      "win_prob_home": 0.522,
-      "pred_margin_home": 0.769,
+      "win_prob_home": 0.533,
+      "pred_margin_home": 1.147,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -127,21 +127,21 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 111.913,
-        "home_def_rating": 113.091,
-        "home_pace": 99.779,
+        "home_off_rating": 111.871,
+        "home_def_rating": 112.942,
+        "home_pace": 99.778,
         "home_b2b": 0.0,
         "home_rest": 3.0,
         "home_off_rating_rank": 13,
         "home_def_rating_rank": 21,
         "home_pace_rank": 23,
-        "away_off_rating": 114.083,
-        "away_def_rating": 114.073,
-        "away_pace": 101.575,
+        "away_off_rating": 114.154,
+        "away_def_rating": 114.488,
+        "away_pace": 101.602,
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 6,
-        "away_def_rating_rank": 23,
+        "away_def_rating_rank": 26,
         "away_pace_rank": 10
       }
     },
@@ -189,8 +189,8 @@
       "home_color": "#c8102e",
       "gameday": "2027-02-03",
       "gametime": "22:30",
-      "win_prob_home": 0.338,
-      "pred_margin_home": -5.186,
+      "win_prob_home": 0.339,
+      "pred_margin_home": -5.137,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -207,9 +207,9 @@
         "home_off_rating_rank": 28,
         "home_def_rating_rank": 22,
         "home_pace_rank": 19,
-        "away_off_rating": 111.533,
-        "away_def_rating": 112.189,
-        "away_pace": 101.052,
+        "away_off_rating": 111.429,
+        "away_def_rating": 112.142,
+        "away_pace": 101.019,
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 15,
@@ -218,5 +218,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-28T16:13:12.832051+00:00"
+  "last_updated": "2026-12-29T16:13:12.147284+00:00"
 }

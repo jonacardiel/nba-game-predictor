@@ -45,8 +45,8 @@
       "home_color": "#ffd520",
       "gameday": "2027-03-30",
       "gametime": "20:00",
-      "win_prob_home": 0.238,
-      "pred_margin_home": -9.317,
+      "win_prob_home": 0.236,
+      "pred_margin_home": -9.406,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -60,15 +60,15 @@
         "home_pace": 101.998,
         "home_b2b": 1.0,
         "home_rest": 1.0,
-        "home_off_rating_rank": 18,
+        "home_off_rating_rank": 17,
         "home_def_rating_rank": 15,
         "home_pace_rank": 8,
-        "away_off_rating": 114.717,
-        "away_def_rating": 104.876,
-        "away_pace": 99.039,
+        "away_off_rating": 115.134,
+        "away_def_rating": 105.193,
+        "away_pace": 99.132,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 5,
+        "away_off_rating_rank": 2,
         "away_def_rating_rank": 2,
         "away_pace_rank": 28
       }
@@ -206,7 +206,7 @@
         "home_rest": 3.0,
         "home_off_rating_rank": 23,
         "home_def_rating_rank": 5,
-        "home_pace_rank": 5,
+        "home_pace_rank": 6,
         "away_off_rating": 117.253,
         "away_def_rating": 109.475,
         "away_pace": 99.796,
@@ -218,5 +218,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-28T16:13:13.211113+00:00"
+  "last_updated": "2026-12-29T16:13:12.626733+00:00"
 }

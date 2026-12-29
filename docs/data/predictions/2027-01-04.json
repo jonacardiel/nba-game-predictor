@@ -24,7 +24,7 @@
         "home_pace": 101.998,
         "home_b2b": 0.0,
         "home_rest": 2.0,
-        "home_off_rating_rank": 18,
+        "home_off_rating_rank": 17,
         "home_def_rating_rank": 15,
         "home_pace_rank": 8,
         "away_off_rating": 110.918,
@@ -33,7 +33,7 @@
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 19,
-        "away_def_rating_rank": 25,
+        "away_def_rating_rank": 24,
         "away_pace_rank": 2
       }
     },
@@ -61,7 +61,7 @@
         "home_b2b": 0.0,
         "home_rest": 3.0,
         "home_off_rating_rank": 16,
-        "home_def_rating_rank": 18,
+        "home_def_rating_rank": 19,
         "home_pace_rank": 21,
         "away_off_rating": 110.835,
         "away_def_rating": 109.36,
@@ -81,8 +81,8 @@
       "home_color": "#b4975a",
       "gameday": "2027-01-04",
       "gametime": "20:00",
-      "win_prob_home": 0.353,
-      "pred_margin_home": -4.325,
+      "win_prob_home": 0.349,
+      "pred_margin_home": -4.473,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -91,13 +91,13 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 108.811,
-        "home_def_rating": 114.489,
-        "home_pace": 102.283,
+        "home_off_rating": 108.495,
+        "home_def_rating": 114.346,
+        "home_pace": 102.218,
         "home_b2b": 0.0,
         "home_rest": 2.0,
         "home_off_rating_rank": 26,
-        "home_def_rating_rank": 26,
+        "home_def_rating_rank": 25,
         "home_pace_rank": 7,
         "away_off_rating": 112.835,
         "away_def_rating": 111.676,
@@ -105,8 +105,8 @@
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 10,
-        "away_def_rating_rank": 13,
-        "away_pace_rank": 12
+        "away_def_rating_rank": 14,
+        "away_pace_rank": 13
       }
     },
     {
@@ -117,8 +117,8 @@
       "home_color": "#e56020",
       "gameday": "2027-01-04",
       "gametime": "21:00",
-      "win_prob_home": 0.285,
-      "pred_margin_home": -7.271,
+      "win_prob_home": 0.284,
+      "pred_margin_home": -7.26,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -127,20 +127,20 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 111.913,
-        "home_def_rating": 113.091,
-        "home_pace": 99.779,
+        "home_off_rating": 111.871,
+        "home_def_rating": 112.942,
+        "home_pace": 99.778,
         "home_b2b": 0.0,
         "home_rest": 2.0,
         "home_off_rating_rank": 13,
         "home_def_rating_rank": 21,
         "home_pace_rank": 23,
-        "away_off_rating": 114.717,
-        "away_def_rating": 104.876,
-        "away_pace": 99.039,
+        "away_off_rating": 115.134,
+        "away_def_rating": 105.193,
+        "away_pace": 99.132,
         "away_b2b": 0.0,
         "away_rest": 2.0,
-        "away_off_rating_rank": 5,
+        "away_off_rating_rank": 2,
         "away_def_rating_rank": 2,
         "away_pace_rank": 28
       }
@@ -177,7 +177,7 @@
         "away_b2b": 0.0,
         "away_rest": 2.0,
         "away_off_rating_rank": 25,
-        "away_def_rating_rank": 24,
+        "away_def_rating_rank": 23,
         "away_pace_rank": 25
       }
     },
@@ -206,7 +206,7 @@
         "home_rest": 2.0,
         "home_off_rating_rank": 23,
         "home_def_rating_rank": 5,
-        "home_pace_rank": 5,
+        "home_pace_rank": 6,
         "away_off_rating": 111.536,
         "away_def_rating": 108.707,
         "away_pace": 98.455,
@@ -218,5 +218,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-28T16:13:12.598067+00:00"
+  "last_updated": "2026-12-29T16:13:11.856216+00:00"
 }
