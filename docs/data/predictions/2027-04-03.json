@@ -10,7 +10,7 @@
       "gameday": "2027-04-03",
       "gametime": "17:00",
       "win_prob_home": 0.807,
-      "pred_margin_home": 10.99,
+      "pred_margin_home": 10.977,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -19,21 +19,21 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 113.996,
-        "home_def_rating": 109.393,
-        "home_pace": 100.258,
+        "home_off_rating": 114.044,
+        "home_def_rating": 109.431,
+        "home_pace": 100.209,
         "home_b2b": 0.0,
         "home_rest": 2.0,
         "home_off_rating_rank": 7,
         "home_def_rating_rank": 8,
         "home_pace_rank": 21,
-        "away_off_rating": 108.159,
-        "away_def_rating": 114.285,
-        "away_pace": 102.234,
+        "away_off_rating": 108.149,
+        "away_def_rating": 114.245,
+        "away_pace": 102.253,
         "away_b2b": 0.0,
         "away_rest": 3.0,
         "away_off_rating_rank": 27,
-        "away_def_rating_rank": 24,
+        "away_def_rating_rank": 23,
         "away_pace_rank": 7
       }
     },
@@ -45,8 +45,8 @@
       "home_color": "#9ca0a3",
       "gameday": "2027-04-03",
       "gametime": "19:00",
-      "win_prob_home": 0.799,
-      "pred_margin_home": 10.724,
+      "win_prob_home": 0.811,
+      "pred_margin_home": 11.274,
       "spread_line": null,
       "ats_pick": "N/A",
       "covers_by": null,
@@ -55,12 +55,12 @@
       "away_score": null,
       "final": false,
       "detail": {
-        "home_off_rating": 110.273,
-        "home_def_rating": 109.694,
-        "home_pace": 98.971,
+        "home_off_rating": 110.833,
+        "home_def_rating": 109.635,
+        "home_pace": 99.057,
         "home_b2b": 0.0,
         "home_rest": 2.0,
-        "home_off_rating_rank": 22,
+        "home_off_rating_rank": 20,
         "home_def_rating_rank": 9,
         "home_pace_rank": 28,
         "away_off_rating": 107.967,
@@ -74,5 +74,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-31T16:12:48.720088+00:00"
+  "last_updated": "2027-01-01T16:12:33.996394+00:00"
 }
